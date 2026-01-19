@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet"  href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Create Account</h2>
+        <form>
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="email" placeholder="Enter your full name" required>
+            </div>
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="e.g +234 810 000 0000" required>
+            </div>
+            <div class="input-group">
+                <label>Date of Birth</label>
+                <input type="date" name="dob" required>
+            </div>
+            <div class="input-group">
+                <label>Gender</label>
+                <div class="gender-box">
+                    <label><input type="radio" name="gender" value="Male" required> Male</label>
+                    <label><input type="radio" name="gender" value="Female" Female> Female</label>
+                    <label><input type="radio" name="gender" value="Other"  Other> Other</label>
+                </div>
+            </div>
+            <div class="input-group">
+                <label>Country</label>
+                <select required>
+                    <option value="">Select Country</option>
+                    <option>Nigeria</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                    <option>Canada</option>
+                    <option>Ghana</option>
+                    <option>Kenya</option>
+                    <option>South Africa</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Create a password" required>
+            </div>
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="re-type password" required>
+            </div>
+            <div class="terms">
+                <input type="checkbox" required>
+                <span>I agree to the Terms & Conditions</span>
+            </div>
+            <button type="submit">Create Account</button>
+            <div class="links">
+                Already have an account? <a href="#">Login</a>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
